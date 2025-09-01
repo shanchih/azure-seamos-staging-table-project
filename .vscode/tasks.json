@@ -1,0 +1,84 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "tofu init",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "init"
+      ],
+      "problemMatcher": [],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "tofu validate",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "validate"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "tofu plan",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "plan",
+        "-out=tfplan"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "tofu apply",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "apply",
+        "-auto-approve"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "tofu destroy",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "destroy",
+        "-auto-approve"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "tofu fmt",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "fmt"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "tofu show",
+      "type": "shell",
+      "command": "tofu",
+      "args": [
+        "show"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "recommendations": [
+    "hashicorp.terraform", // Still useful for syntax highlighting and basic features
+    "OpenTofu.tofu", // Official OpenTofu extension (if available)
+    "ms-azuretools.vscode-azureterraform", // Azure-specific Terraform/Tofu tools
+    "ms-vscode.azure-account", // Azure authentication
+    "ms-azuretools.vscode-azureresourcegroups", // Azure resource management
+    "msazurermtools.azurerm-vscode-tools", // Azure Resource Manager tools
+    "ms-vscode.azurecli", // Azure CLI integration
+    "usernamehw.errorlens", // Error highlighting
+    "eamodio.gitlens", // Git enhancements
+    "redhat.vscode-yaml", // YAML support
+    "ms-vscode.powershell", // PowerShell support
+    "bungcip.better-toml", // TOML support
+    "4ops.terraform", // Alternative Terraform extension (good for Tofu)
+    "mindginative.terraform-syntax" // Terraform syntax highlighting
+  ]
+}
